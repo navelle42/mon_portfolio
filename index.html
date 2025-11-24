@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONTCHO Navelle Sonia - Développeur Front-end & Designer UX/UI</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <span class="logo-text">MONTCHO Navelle</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#design">Design</a></li>
+                <li><a href="#dev">Développement</a></li>
+                <li><a href="#process">Processus</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact" class="cta-nav">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Développeur Front-end</span>
+                    <span class="title-line accent">& Designer UX/UI</span>
+                </h1>
+                <p class="hero-description">
+                    Je transforme des idées en expériences digitales 
+                    <strong class="highlight">esthétiques et fonctionnelles</strong>
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-palette"></i>
+                        Voir mes projets design
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-code"></i>
+                        Découvrir mes réalisations dev
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projets réalisés</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Ans d'expérience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfaction client</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card design-card">
+                    <i class="fas fa-pencil-alt"></i>
+                    <span>UI/UX Design</span>
+                </div>
+                <div class="floating-card dev-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Front-end Dev</span>
+                </div>
+                <div class="profile-container">
+                    <div class="profile-image"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- Section Design -->
+    <section id="design" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projets Design</h2>
+                <p class="section-subtitle">Des interfaces qui allient beauté et utilisabilité</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card design">
+                    <div class="project-image">
+                        <img src="images/design1.jpg" alt="Maquette d'application mobile">
+                        <div class="project-overlay">
+                            <button class="btn-view">
+                                <i class="fas fa-eye"></i>
+                                Voir le projet
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Application Mobile Fitness</h3>
+                        <p>UI/UX Design complet avec recherche utilisateur et prototypage interactif</p>
+                        <div class="project-meta">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-tag">UI/UX</span>
+                        </div>
+                        <div class="tools">
+                            <span class="tool">Figma</span>
+                            <span class="tool">Adobe XD</span>
+                            <span class="tool">Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card design">
+                    <div class="project-image">
+                        <img src="images/design2.jpg" alt Design System">
+                        <div class="project-overlay">
+                            <button class="btn-view">
+                                <i class="fas fa-eye"></i>
+                                Voir le projet
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Design System Enterprise</h3>
+                        <p>Création d'un système de design scalable pour une grande entreprise</p>
+                        <div class="project-meta">
+                            <span class="project-tag">Design System</span>
+                            <span class="project-tag">Enterprise</span>
+                        </div>
+                        <div class="tools">
+                            <span class="tool">Figma</span>
+                            <span class="tool">ZeroHeight</span>
+                            <span class="tool">Storybook</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Développement -->
+    <section id="dev" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projets Développement</h2>
+                <p class="section-subtitle">Des solutions techniques robustes et performantes</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card dev">
+                    <div class="project-image">
+                        <img src="images/dev1.jpg" alt="Plateforme E-commerce">
+                        <div class="project-overlay">
+                            <button class="btn-view">
+                                <i class="fas fa-external-link-alt"></i>
+                                Voir le site
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Plateforme E-commerce</h3>
+                        <p>Développement front-end d'une marketplace avec panier dynamique et paiement sécurisé</p>
+                        <div class="project-meta">
+                            <span class="project-tag">E-commerce</span>
+                            <span class="project-tag">React</span>
+                        </div>
+                        <div class="tools">
+                            <span class="tool">React</span>
+                            <span class="tool">TypeScript</span>
+                            <span class="tool">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card dev">
+                    <div class="project-image">
+                        <img src="images/dev2.jpg" alt="Application Web">
+                        <div class="project-overlay">
+                            <button class="btn-view">
+                                <i class="fas fa-external-link-alt"></i>
+                                Voir la démo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Application SaaS</h3>
+                        <p>Plateforme de gestion de projet avec temps réel et collaboration d'équipe</p>
+                        <div class="project-meta">
+                            <span class="project-tag">SaaS</span>
+                            <span class="project-tag">Vue.js</span>
+                        </div>
+                        <div class="tools">
+                            <span class="tool">Vue.js</span>
+                            <span class="tool">Firebase</span>
+                            <span class="tool">SCSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Process -->
+    <section id="process" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mon Processus Créatif</h2>
+                <p class="section-subtitle">De l'idée au produit final : une approche méthodique</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <span class="step-number">01</span>
+                    <h3>Discovery & Research</h3>
+                    <p>Analyse des besoins utilisateurs et recherche marché pour définir les objectifs</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <span class="step-number">02</span>
+                    <h3>Design Thinking</h3>
+                    <p>Wireframes, prototypes et tests utilisateurs pour valider les concepts</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="step-number">03</span>
+                    <h3>Développement</h3>
+                    <p>Intégration précise et développement sur mesure avec les meilleures pratiques</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <span class="step-number">04</span>
+                    <h3>Launch & Optimize</h3>
+                    <p>Déploiement et optimisation continue basée sur les retours utilisateurs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Compétences</h2>
+                <p class="section-subtitle">Un mélange équilibré de créativité et de technique</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Design & UX</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">UI Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">UX Research</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Prototypage</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Développement</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">React/Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Booststrap</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS/SCSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 96%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Travaillons ensemble</h2>
+                    <p>Discutons de votre projet et créons quelque chose d'extraordinaire</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:navellemontcho@gmail.com">navellemontcho@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>Téléphone</span>
+                                <a href="tel:+229 01 46 78 60 28">+229 01 46 78 60 28</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Localisation</span>
+                                <span>Parakou, Bénin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo">MONTCHO Navelle</div>
+                    <p>Développeur Front-end & Designer UX/UI passionnée</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/navelle42" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                  
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+                <!-- Bouton WhatsApp Flottant -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/+22946786028?text=Bonjour%20Navelle%2C%20je%20souhaite%20vous%20contacter%20pour%20un%20projet." 
+           target="_blank" 
+           class="whatsapp-link"
+           aria-label="Contactez-moi sur WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <div class="whatsapp-tooltip">Contactez-moi !</div>
+    </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MONTCHO Navelle Sonia. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
